@@ -1,0 +1,20 @@
+<suite name="GroceryApplication" parallel="tests" thread-count="2">
+	<!-- In parallel tag we can have methods or class or tests. thread count upto n.
+	which mean it will run all methods at a time-->
+	<listeners>
+		<listener class-name="listeners.ExtentReport"></listener>
+		<listener class-name="listeners.RetryListener"></listener>
+	</listeners>
+	<test name="chromeTest">
+		<parameter name="browser" value="chrome"></parameter>
+		<classes>
+			<class name="testCases.LoginPageTest"></class>
+				</classes>
+	</test>
+	<test name="firefoxTest">
+		<parameter name="browser" value="firefox"></parameter>
+		<classes>
+			<class name="testCases.AdminListingPageTest"></class>
+		</classes>
+	</test>
+</suite>
